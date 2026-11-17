@@ -1,0 +1,9 @@
+services:
+  admidio:
+    image: 
+admidio/admidio
+:
+v5.0.18
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
