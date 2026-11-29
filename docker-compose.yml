@@ -2,5 +2,11 @@ services:
   admidio:
     image: admidio/admidio:v5.0.18
     restart: unless-stopped
+    ports:
+      - "8080:8080"
     environment:
       TZ: Asia/Shanghai
+    volumes:
+      - ./adm_my_files:/opt/app-root/src/adm_my_files
+      - ./plugins:/opt/app-root/src/plugins
+      - ./themes:/opt/app-root/src/themes

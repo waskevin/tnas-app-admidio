@@ -17,6 +17,8 @@ admidio 是一个可在自有 NAS 上运行的容器应用。
 - linux/amd64（x86_64）
 - linux/arm64（aarch64）
 
+Web 端口为容器 8080；Compose 映射宿主 8080。持久化目录为 `/opt/app-root/src/adm_my_files`、`/opt/app-root/src/plugins` 和 `/opt/app-root/src/themes`。
+
 镜像版本固定为 v5.0.18，不使用 latest。发布前应分别在 amd64 与 arm64 节点完成镜像拉取和启动检查。
 
 ## Docker 运行示例
