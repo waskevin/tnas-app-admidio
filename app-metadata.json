@@ -8,6 +8,6 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "admidio container application prepared for TerraMaster TOS",
+  "description": "Self-hosted open-source membership management software for clubs, associations, groups, and organizations.",
   "submission_status": "not_submitted"
 }
